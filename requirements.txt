@@ -1,0 +1,13 @@
+numpy
+scipy
+cvxpy
+ecos
+clarabel
+transformers
+jinja2
+huggingface_hub
+llama-cpp-python
+gguf
+rich
+# Optional: Wasserstein robust-blocking diagnostic
+pot
